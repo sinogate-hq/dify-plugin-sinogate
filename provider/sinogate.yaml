@@ -1,0 +1,90 @@
+provider: sinogate
+label:
+  en_US: SinoGate
+  zh_Hans: 深空渡 (SinoGate)
+description:
+  en_US: Unified gateway for DeepSeek, Qwen, GLM, Kimi, and MiniMax models via SinoGate.
+  zh_Hans: 通过深空渡 / SinoGate 一把密钥调用 DeepSeek、Qwen、GLM、Kimi、MiniMax 全系国产旗舰模型。
+icon_small:
+  en_US: icon.svg
+icon_large:
+  en_US: icon.svg
+background: '#EFF4FF'
+supported_model_types: [llm]
+configurate_methods: [predefined-model, customizable-model]
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API 密钥
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your SinoGate API key (sk-sg-...)
+        zh_Hans: 输入你的深空渡 / SinoGate API 密钥 (sk-sg-...)
+    - variable: endpoint_region
+      label:
+        en_US: Gateway Endpoint
+        zh_Hans: 接入节点
+      type: select
+      required: false
+      default: global
+      options:
+        - value: global
+          label:
+            en_US: Global (api.sinogate.ai)
+            zh_Hans: 海外节点 (api.sinogate.ai)
+        - value: cn
+          label:
+            en_US: China Mainland (api.shenkongdu.com)
+            zh_Hans: 国内节点 (api.shenkongdu.com)
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+      zh_Hans: 模型名称
+    placeholder:
+      en_US: e.g. deepseek-v4-1-flash-261017
+      zh_Hans: 例如 deepseek-v4-1-flash-261017
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API 密钥
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your SinoGate API key (sk-sg-...)
+        zh_Hans: 输入你的深空渡 / SinoGate API 密钥 (sk-sg-...)
+    - variable: endpoint_region
+      label:
+        en_US: Gateway Endpoint
+        zh_Hans: 接入节点
+      type: select
+      required: false
+      default: global
+      options:
+        - value: global
+          label:
+            en_US: Global (api.sinogate.ai)
+            zh_Hans: 海外节点 (api.sinogate.ai)
+        - value: cn
+          label:
+            en_US: China Mainland (api.shenkongdu.com)
+            zh_Hans: 国内节点 (api.shenkongdu.com)
+help:
+  title:
+    en_US: Get a SinoGate API key
+    zh_Hans: 获取深空渡 / SinoGate API 密钥
+  url:
+    en_US: https://sinogate.ai/app/keys
+    zh_Hans: https://shenkongdu.com/app/keys
+models:
+  llm:
+    predefined: [models/llm/*.yaml]
+    position: models/llm/_position.yaml
+extra:
+  python:
+    provider_source: provider/sinogate.py
+    model_sources: [models/llm/llm.py]

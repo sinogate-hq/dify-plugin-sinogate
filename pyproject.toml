@@ -1,0 +1,10 @@
+[project]
+name = "dify-plugin-sinogate"
+version = "0.1.0"
+description = "Official SinoGate / Shenkongdu Model Provider plugin for Dify"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "dify-plugin>=0.5.0,<0.12.0",
+]
