@@ -1,6 +1,6 @@
 # SinoGate Model Provider Plugin for Dify
 
-Official **SinoGate / 深空渡** Model Provider plugin for [Dify](https://dify.ai), giving Dify Chatflows, Workflows, and Agents unified access to China's frontier LLMs (`DeepSeek-V4.1-Flash`, `DeepSeek-V4-Pro`, `Qwen4-Max`, `GLM-5.4`, `Kimi-K3.1-Pro`, `MiniMax-M3`, plus any custom model ID from the live catalog) with one API key.
+Official **SinoGate** Model Provider plugin for [Dify](https://dify.ai), giving Dify Chatflows, Workflows, and Agents unified access to China's frontier LLMs (`DeepSeek-V4.1-Flash`, `DeepSeek-V4-Pro`, `Qwen4-Max`, `GLM-5.4`, `Kimi-K3.1-Pro`, `MiniMax-M3`, plus any custom model ID from the live catalog) with one API key.
 
 ## Features
 

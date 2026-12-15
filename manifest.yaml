@@ -28,6 +28,7 @@ plugins:
 meta:
   version: 0.0.1
   arch: [amd64, arm64]
+  minimum_dify_version: '1.9.0'
   runner:
     language: python
     version: '3.12'
